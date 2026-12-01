@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matheus | Desenvolvedor Full-Stack</title>
+    <meta
+      name="description"
+      content="Portfólio de Matheus, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Full-Stack em formação."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ======= HEADER ======= -->
+    <header>
+      <div class="container nav">
+        <a href="#inicio" class="logo" aria-label="Início">M/</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#inicio" class="active"
+              ><i class="fa-solid fa-house"></i> Início</a
+            >
+          </li>
+          <li>
+            <a href="#sobre"><i class="fa-solid fa-user"></i> Sobre</a>
+          </li>
+          <li>
+            <a href="#projetos"
+              ><i class="fa-solid fa-diagram-project"></i> Projetos</a
+            >
+          </li>
+          <li>
+            <a href="#skills"><i class="fa-solid fa-gears"></i> Skills</a>
+          </li>
+          <li>
+            <a href="#contato"><i class="fa-solid fa-message"></i> Contato</a>
+          </li>
+        </ul>
+
+        <a
+          class="btn-github"
+          href="https://github.com/SEU-USUARIO"
+          target="_blank"
+          rel="noopener"
+        >
+          <i class="fa-brands fa-github"></i> GitHub
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ======= HERO ======= -->
+      <section class="hero" id="inicio">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Olá, eu sou <strong>Matheus</strong></h1>
+            <h2>
+              Desenvolvedor Full-Stack em formação <span class="slash">/</span>
+            </h2>
+            <p>
+              Estudante de Análise e Desenvolvimento de Sistemas na UMC, com interesse em desenvolvimento de software e tecnologia. Busco aprimorar continuamente minhas habilidades técnicas e desenvolver soluções eficientes, funcionais e capazes de gerar impacto positivo na vida das pessoas.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projetos" class="btn btn-primary"
+                ><i class="fa-solid fa-code"></i> Ver meus projetos
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+              <a href="#contato" class="btn btn-outline"
+                ><i class="fa-regular fa-envelope"></i> Entrar em contato</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= SOBRE ======= -->
+      <section class="about" id="sobre">
+        <div class="container about-grid">
+          <div class="about-text">
+            <h2 class="section-title"><span class="slash">/</span>Sobre Mim</h2>
+            <p>
+              Sou um estudante de <b>ADS</b> na <b>UMC</b>, sempre em busca de aprender mais sobre
+              desenvolvimento, redes, sistemas e tudo que envolve o mundo da
+              tecnologia.
+            </p>
+            <p>
+              Tenho experiência com Python, JavaScript, React, Node.js,
+              PostgreSQL e Java. Meu objetivo é me tornar um
+              desenvolvedor completo, criando projetos que façam a diferença.
+            </p>
+            <a href="#contato" class="btn btn-outline"
+              >Saiba mais sobre mim <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <ul class="about-info">
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i
+              ><span>Estudante na UMC<br />(ADS)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-laptop-code"></i
+              ><span>Foco em Back-End<br />(Python, Node.js, Java)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i
+              ><span>Mogi das Cruzes - SP<br />(Brasil)</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ======= PROJETOS ======= -->
+      <section class="projects" id="projetos">
+        <div class="container">
+          <div class="projects-head">
+            <h2 class="section-title">
+              <span class="slash">/</span>Meus Projetos
+            </h2>
+            <a
+              href="https://github.com/M4th3usB0rg3z009?tab=repositories"
+              target="_blank"
+              rel="noopener"
+              >Ver todos os projetos <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="projects-grid">
+            <a
+              class="project"
+              href="https://github.com/M4th3usB0rg3z009/IRLQuest"
+              target="_blank"
+              rel="noopener"
+            >
+              <div
+                class="project-cover"
+                style="background-image: url(&quot;assets/Mockup Neon do App IRLQuest.png&quot;)"
+              ></div>
+              <div class="project-body">
+                <h3>IRLQuest</h3>
+                <p>Um app gamificado para atingir seu objetivos com temática de RPG.</p>
+                <div class="tags">
+                  <span>React Native</span><span>Em Desenvolvimento</span
+                  ><span>TypeScript</span>
+                </div>
+              </div>
+            </a>
+
+            <a
+              class="project"
+              href="https://github.com/M4th3usB0rg3z009/conecta-plus"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="project-cover" style="background-image:url('assets/conecta.svg')"></div>
+              <div class="project-body">
+                <h3>Conecta+</h3>
+                <p>Portal web gratuito de orientação e inclusão digital, oferecendo conteúdos acessíveis.</p>
+                <div class="tags">
+                  <span>React</span><span>Tailwind</span><span>TypeScript</span>
+                </div>
+              </div>
+            </a>
+
+            <a
+              class="project"
+              href="https://github.com/M4th3usB0rg3z009/PokeHub"
+              target="_blank"
+              rel="noopener"
+            >
+              <div
+                class="project-cover"
+                style="background-image: url(&quot;assets/Mockup promocional do app PokéHub.png&quot;)"
+              ></div>
+              <div class="project-body">
+                <h3>PokeHub</h3>
+                <p>
+                  Uma plataforma web moderna para explorar o universo Pokémon.
+                </p>
+                <div class="tags">
+                  <span>React</span><span>Node.js</span><span>PostegreSQL</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= SKILLS ======= -->
+      <section class="skills" id="skills">
+        <div class="container">
+          <h2 class="section-title">
+            <span class="slash">/</span>Minhas Skills
+          </h2>
+          <div class="skills-wrap">
+            <div class="skills-grid">
+              <div class="skill">
+                <i class="devicon-python-plain colored"></i>Python
+              </div>
+              <div class="skill">
+                <i class="devicon-javascript-plain colored"></i>JavaScript
+              </div>
+              <div class="skill">
+                <i class="devicon-typescript-plain colored"></i>TypeScript
+              </div>
+              <div class="skill">
+                <i class="devicon-react-original colored"></i>React
+              </div>
+              <div class="skill">
+                <i class="devicon-react-original colored"></i>React Native
+              </div>
+              <div class="skill">
+                <i class="devicon-nodejs-plain colored"></i>Node.js
+              </div>
+              <div class="skill">
+                <i class="devicon-express-original plain"></i>Express
+              </div>
+              <div class="skill">
+                <i class="devicon-postgresql-plain colored"></i>PostgreSQL
+              </div>
+              <div class="skill">
+                <i class="devicon-html5-plain colored"></i>HTML5
+              </div>
+              <div class="skill">
+                <i class="devicon-css3-plain colored"></i>CSS3
+              </div>
+              <div class="skill">
+                <i class="devicon-git-plain colored"></i>Git
+              </div>
+              <div class="skill">
+                <i class="devicon-docker-plain colored"></i>Docker
+              </div>
+            </div>
+
+            <div class="skills-highlight">
+              <i class="fa-solid fa-chart-line"></i>
+              <span
+                >Sempre aprendendo, evoluindo e buscando novos desafios!</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======= CONTATO ======= -->
+      <section class="contact" id="contato">
+        <div class="container">
+          <h2><span class="slash">/</span> Vamos conversar?</h2>
+          <p>
+            Se quiser trocar uma ideia, colaborar em um projeto, ou apenas falar
+            sobre tecnologia, é só me chamar!
+          </p>
+          <div class="contact-buttons">
+            <a class="btn btn-outline" href="mailto:seuemail@exemplo.com"
+              ><i class="fa-regular fa-envelope"></i> Meu E-mail</a
+            >
+            <a
+              class="btn btn-outline"
+              href="https://github.com/SEU-USUARIO"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-github"></i> GitHub</a
+            >
+            <a
+              class="btn btn-outline"
+              href="https://www.linkedin.com/in/SEU-USUARIO"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
